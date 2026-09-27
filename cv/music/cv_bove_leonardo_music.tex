@@ -1,0 +1,79 @@
+\documentclass[11pt]{article}
+\usepackage[english]{babel}
+\usepackage{enumitem}
+\usepackage{fancyhdr}
+\usepackage{fontawesome5}
+\usepackage{geometry}
+\usepackage{hyperref}
+\usepackage{microtype}
+\usepackage{needspace}
+\usepackage{titlesec}
+\hypersetup{colorlinks, urlcolor=black, linkcolor=black}
+
+% Geometry
+\geometry{hmargin=1.9cm, vmargin=1.60cm}
+\setlength\parindent{0pt}
+\setlength{\smallskipamount}{8pt plus 3pt minus 3pt}
+\setlength{\medskipamount}{16pt plus 6pt minus 6pt}
+\setlength{\bigskipamount}{24pt plus 8pt minus 8pt}
+
+% Style
+\pagestyle{empty}
+\titleformat{\section}{\scshape\LARGE\raggedright}{}{0em}{}[\titlerule]
+\titlespacing{\section}{0pt}{\medskipamount}{\smallskipamount}
+\newcommand{\heading}[2]{\centering{\Huge #1}\\\smallskip{\large{#2}}}
+\newcommand{\entry}[4]{{{\textbf{#1}}} \hfill #3 \\ #2 \hfill #4}
+\newcommand{\noboldentry}[4]{{{#1}} \hfill #3 \\ #2 \hfill #4}
+
+\begin{document}
+
+	% Name & headline
+	\heading{Leonardo Bove}{Classical Violinist\\15+ years of training in solo, chamber, and orchestral performance}
+
+	% Contact line
+	\begin{center}
+		\footnotesize
+		\faMapPin\ Chicago, IL \quad\textbar\quad
+		\faPhone\ +1 708 979 4242 \quad\textbar\quad
+		\faEnvelope\ \href{mailto:leonardobove2031@u.northwestern.edu}{leonardobove2031@u.northwestern.edu} \quad\textbar\quad
+		\faLinkedin\ \href{https://www.linkedin.com/in/leonardo-bove-86a1481b3/}{linkedin.com/in/leonardo-bove-86a1481b3}
+	\end{center}
+
+	\section{training}
+
+	\entry{Violin Studies}{Istituto di Musica ``Hans Werner Henze''}{Montepulciano, Italy}{2009 -- Present}
+	\begin{itemize}[noitemsep,leftmargin=10.0mm,rightmargin=0mm,topsep=6pt]
+		\item Studied violin under M\textsuperscript{o} Renata Lacko
+	\end{itemize}
+
+	\entry{Pre-Conservatory Certification Exams}{ISSM ``Rinaldo Franci''}{Siena, Italy}{2015 -- 2018}
+	\begin{itemize}[noitemsep,leftmargin=10.0mm,rightmargin=0mm,topsep=6pt]
+		\item Completed certification exams in music theory, harmony, and violin performance
+	\end{itemize}
+
+	\section{ensembles \& performance highlights}
+
+	\entry{Violin, Section Player}{Orchestra Poliziana}{Montepulciano, Italy}{2015 -- 2025}
+	\begin{itemize}[noitemsep,leftmargin=10.0mm,rightmargin=0mm,topsep=6pt]
+		\item Performed annually in the Christmas Concert (Chiesa del Ges\`u) and the spring concert (Tempio di San Biagio), Montepulciano
+		\item Performed each year at the Cantiere Internazionale d'Arte di Montepulciano, including the closing concert and, in some seasons, the main opera production
+		\item Guest performance at the Teatro del Maggio Musicale Fiorentino, Florence: Mozart's \textit{Requiem} (K.626) and Violin Concerto No.\ 3, a benefit concert conducted by Maximilian Fane before an audience of $\sim$1,000 including maestro Zubin Mehta (Oct. 2018)
+	\end{itemize}
+
+	\entry{Violin}{Giovani Archi Poliziani (G.A.P.)}{Montepulciano, Italy}{2013 -- 2018}
+	\begin{itemize}[noitemsep,leftmargin=10.0mm,rightmargin=0mm,topsep=6pt]
+		\item Performed with this chamber string ensemble of Istituto di Musica students in churches and community events across the region
+	\end{itemize}
+
+	\entry{Violin, Musical Accompaniment}{Bruscello Poliziano}{Montepulciano, Italy}{2021 -- 2025}
+	\begin{itemize}[noitemsep,leftmargin=10.0mm,rightmargin=0mm,topsep=6pt]
+		\item Performed in the orchestra accompanying Montepulciano's centuries-old folk-theatre tradition, staged annually in Piazza Grande in mid-August
+	\end{itemize}
+
+	\section{honors \& awards}
+
+	\entry{``Guido Masneri'' Scholarship --- Best Student}{Fondazione Cantiere Internazionale d'Arte di Montepulciano}{Montepulciano, Italy}{2013 -- 2014}
+
+	\entry{``Orchestra Poliziana'' Special Prize Scholarship}{Fondazione Cantiere Internazionale d'Arte di Montepulciano}{Montepulciano, Italy}{2017 -- 2018}
+
+\end{document}

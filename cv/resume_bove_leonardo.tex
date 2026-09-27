@@ -9,16 +9,12 @@
 %\usepackage[sf]{libertine}
 \usepackage{microtype}
 \usepackage{needspace}
-\usepackage{paracol}
-\usepackage{supertabular}
 \usepackage{titlesec}
 \usepackage{enumitem}
 \hypersetup{colorlinks, urlcolor=black, linkcolor=black}
 
 % Geometry
 \geometry{hmargin=1.9cm, vmargin=1.60cm}
-\columnratio{0.65, 0.35}
-\setlength\columnsep{0.05\textwidth}
 \setlength\parindent{0pt}
 \setlength{\smallskipamount}{8pt plus 3pt minus 3pt}
 \setlength{\medskipamount}{16pt plus 6pt minus 6pt}
@@ -36,24 +32,18 @@
 
 \begin{document}
 
-	\begin{paracol}{2}
+	% Name & headline
+	\heading{Leonardo Bove}{Ph.D. Student in Computer Science, Northwestern University\\Quantum Engineering Research with SQMS, Fermilab}
 
-		% Name & headline
-		\heading{Leonardo Bove}{Ph.D. Student in Computer Science, Northwestern University\\Quantum Engineering Research with SQMS, Fermilab}
-
-		\switchcolumn
-
-		% Identity card
-		\vspace{0.01\textheight}
-		\begin{supertabular}{ll}
-			\footnotesize\faMapPin & Chicago, IL, USA \\
-			\footnotesize\faPhone & +1 708 979 4242 \\
-			\footnotesize\faEnvelope & \href{mailto:leonardobove2031@u.northwestern.edu}{leonardobove2031@u.northwestern.edu} \\
-			\footnotesize\faLinkedin & \href{https://www.linkedin.com/in/leonardo-bove-86a1481b3/}{leonardobove} \\
-			\footnotesize\faGithub & \href{https://github.com/leonardobove}{leonardobove} \\
-		\end{supertabular}
-
-	\end{paracol}
+	% Contact line
+	\begin{center}
+		\footnotesize
+		\faMapPin\ Chicago, IL \quad\textbar\quad
+		\faPhone\ +1 708 979 4242 \quad\textbar\quad
+		\faEnvelope\ \href{mailto:leonardobove2031@u.northwestern.edu}{leonardobove2031@u.northwestern.edu} \quad\textbar\quad
+		\faLinkedin\ \href{https://www.linkedin.com/in/leonardo-bove-86a1481b3/}{linkedin.com/in/leonardo-bove-86a1481b3} \quad\textbar\quad
+		\faGithub\ \href{https://github.com/leonardobove}{github.com/leonardobove}
+	\end{center}
 
 	\section{education}
 
@@ -62,21 +52,15 @@
 		\item Focus: compilers, algorithms, and infrastructure for fault-tolerant quantum computing, quantum error correction, and quantum control
 	\end{itemize}
 
-	\smallskip
-
 	\entry{M.Sc. in Computer Science}{Northwestern University}{Evanston, IL, USA}{Sep. 2026 -- Present}
-
-	\smallskip
 
 	\entry{M.Sc. in Electronic Engineering}{University of Pisa}{Pisa, Italy}{Sep. 2023 -- Oct. 2025}
 	\begin{itemize}[noitemsep,leftmargin=10.0mm,rightmargin=0mm,topsep=6pt]
-		\item Degree grade: 110/110 \textit{summa cum laude} (highest distinction)
+		\item Degree grade: \textit{summa cum laude} (highest distinction)
 		\item Thesis: "\textit{Superconducting qubit readout and control system based on FPGA and development of a pulse sequencer}"
 	\end{itemize}
 
-	\smallskip
-
-	\entry{B.Sc. in Electronic Engineering}{University of Pisa, 110/110 \textit{summa cum laude}}{Pisa, Italy}{Sep. 2020 -- Jul. 2023}
+	\entry{B.Sc. in Electronic Engineering}{University of Pisa, \textit{summa cum laude}}{Pisa, Italy}{Sep. 2020 -- Jul. 2023}
 
 	\section{experience}
 
