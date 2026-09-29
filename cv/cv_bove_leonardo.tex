@@ -23,13 +23,13 @@
 \titleformat{\section}{\scshape\LARGE\raggedright}{}{0em}{}[\titlerule]
 \titlespacing{\section}{0pt}{\bigskipamount}{\smallskipamount}
 %\newcommand{\heading}[2]{\centering{\sffamily\Huge #1}\\\smallskip{\large{#2}}}
-\newcommand{\heading}[2]{\centering{\Huge #1}\\\smallskip{\large{#2}}}
+\newcommand{\heading}[2]{\begin{center}{\Huge #1}\\\smallskip{\large{#2}}\end{center}}
 \newcommand{\entry}[4]{{{\textbf{#1}}} \hfill #3 \\ #2 \hfill #4}
 \newcommand{\noboldentry}[4]{{{#1}} \hfill #3 \\ #2 \hfill #4}
 \newcommand{\tableentry}[3]{\textsc{#1} & #2\expandafter\ifstrequal\expandafter{#3}{}{\\}{\\[6pt]}}
 
 \begin{document}
-	
+
 	%\vspace*{\fill}
 
 	% Name & headline
@@ -73,7 +73,7 @@
 		\item Thesis advisor: Professor Massimo Macucci
 		\item Degree grade: \textit{summa cum laude} (highest distinction)
 	\end{itemize}
-	
+
 	\section{research experience}
 
 	\entry{Quantum Engineer}{SQMS, Fermilab}{Batavia, IL, USA}{Jan. 2026 -- Aug. 2026}
@@ -87,7 +87,7 @@
 	%\smallskip
 
 	\entry{Graduate Research Fellow in Quantum \& Electronic Engineering}{Department of Information Engineering, University of Pisa}{Pisa, Italy}{Sep. 2025 -- Jan. 2026}
-	
+
 	\smallskip
 	Recipient of a research fellowship titled "\textit{Measurement of relaxation and decoherence times in superconducting qubits}".
 	\begin{itemize}[noitemsep,leftmargin=10.0mm,rightmargin=0mm,topsep=6pt]
@@ -108,9 +108,9 @@
 		\item Applied Qubase to characterize 2D and 3D superconducting qubits and support advanced quantum experiments (e.g. parallel fast-decay detection sequence).
 		\item Automated calibration workflows for high-throughput measurements.
 	\end{itemize}
-	
+
 	\section{professional experience}
-	
+
 	\entry{Chief Technology Officer}{E-Team Squadra Corse, FSAE team}{Pisa, Italy}{Sep. 2023 -- Sep. 2024}
 	\begin{itemize}[noitemsep,leftmargin=10.0mm,rightmargin=0mm,topsep=6pt]
 		\item Directed the development of the University of Pisa's first electric race car (\textit{Electronics \& Software Divisions}) for the 2023--2024 season, leading a team of $\sim$100 members.
@@ -121,26 +121,26 @@
 		\item Fostered team cohesion through structured team-building initiatives.
 		\item Organized personnel logistics and supervised technical activities.
 	\end{itemize}
-	
+
 	%\smallskip
-	
+
 	\entry{Embedded Software Developer}{Sintonica s.r.l.}{Navacchio (PI), Italy}{May 2023 -- Sep. 2023}
 	\begin{itemize}[noitemsep,leftmargin=10.0mm,leftmargin=10.0mm,rightmargin=0mm,topsep=6pt]
 		\item Developed firmware drivers for TFT LCD displays on a custom embedded OS using Infineon PSoC ARM microcontrollers.
 		\item Contributed to the layout and enhancement of the company’s development kit PCB, integrating Cypress and nRF PSoC platforms.
 	\end{itemize}
-	
+
 	%\smallskip
-	
+
 	\entry{PCB Designer and Embedded System Developer}{E-Team Squadra Corse, FSAE team}{Pisa, Italy}{Sep. 2022 -- Sep. 2023}
 	\begin{itemize}[noitemsep,leftmargin=10.0mm,rightmargin=0mm,topsep=6pt]
 		\item Led development of embedded software for onboard PCB systems.
 		\item Implemented components of the Vehicle Control Unit using the FreeRTOS real-time OS.
 		\item Engineered a multi-architecture bootloader (ARM/AVR) with CAN bus support, enabling rapid firmware updates for inaccessible microcontrollers in time-critical scenarios.
-		
+
 		\item Conducted unit and integration testing of firmware modules. Co-developed a virtualization framework enabling \textit{Model-in-the-loop} and \textit{Software-in-the-loop} testing of firmware prior to deployment on physical hardware.
 	\end{itemize}
-	
+
 	\section{skills}
 	\begin{minipage}[t]{0.48\textwidth}
 		\textbf{Software Development Tools \& OS} \\
@@ -172,7 +172,7 @@
 		\textbf{Lab \& Fabrication} \\
 		VNA, soldering, prototyping, Autodesk Fusion 360, 3D printing
 	\end{minipage}
-	
+
 	\section{languages}
 	\begin{tabular}{l l}
 		\textbf{Italian} & Native speaker \\
@@ -181,31 +181,31 @@
 		\textbf{Spanish} & B1 level \\
 		\textbf{French} & A2 level
 	\end{tabular}
-	
+
 	\section{invited talks \& presentations}
 	\entry{Invited Talk}{Quantum Device Lab, Department of Physics, ETH Zürich}{Zürich, Switzerland}{Jul. 2025} \\
 	"\textit{Superconducting qubit readout and control system based on FPGA and development of a pulse sequencer}"
-	
+
 	\section{selected projects}
-	
+
 	%\smallskip
-	
+
 	\entry{\href{https://github.com/leonardobove/handwritten_digit_recognition}{Handwritten Digit Recognition}}{University of Pisa, \textit{Digital System Design}, Professor Roberto Saletti}{Pisa, Italy}{Jan. 2025 -- Feb. 2025}
 	\begin{itemize}[noitemsep,leftmargin=10.0mm,rightmargin=0mm,topsep=6pt]
 		\item Engineered a neural-network–based handwritten digit recognizer on the Altera DE10-Lite (MAX10 FPGA).
 		\item Built a Python digital twin for training and quantization.
 		\item Implemented custom Verilog drivers for touchscreen control and LT24 visualization.
 	\end{itemize}
-	
+
 	%\smallskip
 	\entry{\href{https://github.com/leonardobove/dual_axis_accelerometer}{Dual Axis Accelerometer}}{University of Pisa, \textit{Sensor and Microsystem Design}, Professor Massimo Piotto}{Pisa, Italy}{Dec. 2024 -- Jan. 2025}
 	\begin{itemize}[noitemsep,leftmargin=10.0mm,rightmargin=0mm,topsep=6pt]
 		\item Simulated a dual-axis MEMS accelerometer with T-shaped beams using COMSOL.
 		\item Analyzed device performance and application range, benchmarking against lumped-element models.
 	\end{itemize}
-	
+
 	%\smallskip
-	
+
 	\entry{\href{https://github.com/leonardobove/rubiks_cube_automatic_solver/tree/main}{Rubik's Cube Automatic Solver}}{University of Pisa, \textit{Mechatronic Systems Design}, Professor Roberto Di Rienzo}{Pisa, Italy}{Nov. 2024 -- Dec. 2024}
 	\begin{itemize}[noitemsep,leftmargin=10.0mm,rightmargin=0mm,topsep=6pt]
 		\item Designed a servo-actuated Rubik's Cube solver robot controlled by an S32K144EVB.
@@ -220,37 +220,41 @@
 		\item Modeled and simulated a SpaceFibre-compatible 6.25GHz PLL, using the SG25H4 0.25 \(\mu\)m SiGe BiCMOS technology.
 		\item Evaluated system stability and performance metrics.
 	\end{itemize}
-	
-	
+
+
 	\section{honors \& awards}
-	
+
 	\entry{\textit{Summa cum laude} (110/110), M.Sc. in Electronic Engineering}{University of Pisa}{Pisa, Italy}{2025}
-	
+
 	\smallskip
 	\entry{\textit{Summa cum laude} (110/110), B.Sc. in Electronic Engineering}{University of Pisa}{Pisa, Italy}{2023}
-	
+
 	\smallskip
-	\entry{Merit-Based Scholarships (3)}{\textit{Cantiere Internazionale d'Arte di Montepulciano} foundation}{Montepulciano, Italy}{}
-	
+	\entry{Industry 5.0 Excellence Learning Path}{FoReLab project, University of Pisa}{Pisa, Italy}{2025}
+
 	\smallskip
-	\entry{Industry 5.0 Excellence Learning Path}{FoReLab project, University of Pisa}{2025}{} \\
-	Specialized training program designed to develop advanced skills in next-generation industrial technologies by integrating research, innovation, and hands-on projects aligned with the principles of Industry 5.0.
-	
+	{\leftskip0pt\rightskip0pt plus 1fil\parfillskip0pt plus 1fil\noindent
+	Specialized training program designed to develop advanced skills in next-generation industrial technologies by integrating research, innovation, and hands-on projects aligned with the principles of Industry 5.0.\par}
+
 	\smallskip
-	\entry{Industry 4.0 Learning Path}{University of Pisa}{2025}{} \\
-	Training program that provides practical and theoretical skills in digital manufacturing, smart automation, and modern industrial technologies aligned with the principles of Industry 4.0.
-	
+	\entry{Industry 4.0 Learning Path}{University of Pisa}{Pisa, Italy}{2025}
+
+	\smallskip
+	{\leftskip0pt\rightskip0pt plus 1fil\parfillskip0pt plus 1fil\noindent
+	Training program that provides practical and theoretical skills in digital manufacturing, smart automation, and modern industrial technologies aligned with the principles of Industry 4.0.\par}
+
 	\section{extracurricular activities}
 	\entry{Private Tutoring}{High school students}{Pisa, Italy}{2023 -- 2025}
 	\begin{itemize}[noitemsep,leftmargin=10.0mm,rightmargin=0mm,topsep=6pt]
 		\item Weekly one-to-one tutoring for 5+ students in Computer Science, Electronics, Physics, and Mathematics, achieving an average 30\% improvement in grades.
 	\end{itemize}
-	
+
 	\smallskip
-	
-	\entry{Violin}{"Hans Werner Henze" Institute of Music}{Montepulciano, Italy}{2009 -- 2021}
+
+	\entry{Violin}{"Hans Werner Henze" Institute of Music}{Montepulciano, Italy}{2009 -- 2025}
 	\begin{itemize}[noitemsep,leftmargin=10.0mm,rightmargin=0mm,topsep=6pt]
 		\item Individual lessons and orchestral performances with the \textit{Poliziana Orchestra} at the annual \textit{Cantiere Internazionale d'Arte di Montepulciano}, plus periodic symphonic concerts.
+		\item Awarded 3 merit-based scholarships (incl. the \textit{Guido Masneri} and \textit{Orchestra Poliziana} prizes) by the \textit{Cantiere Internazionale d'Arte di Montepulciano} foundation.
 	\end{itemize}
-	
+
 \end{document}
