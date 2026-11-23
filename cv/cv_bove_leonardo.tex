@@ -21,7 +21,7 @@
 % Style
 \pagestyle{empty}
 \titleformat{\section}{\scshape\LARGE\raggedright}{}{0em}{}[\titlerule]
-\titlespacing{\section}{0pt}{\medskipamount}{\smallskipamount}
+\titlespacing{\section}{0pt}{\bigskipamount}{\smallskipamount}
 %\newcommand{\heading}[2]{\centering{\sffamily\Huge #1}\\\smallskip{\large{#2}}}
 \newcommand{\heading}[2]{\begin{center}{\Huge #1}\\\smallskip{\large{#2}}\end{center}}
 \newcommand{\entry}[4]{{{\textbf{#1}}} \hfill #3 \\ #2 \hfill #4}
@@ -53,45 +53,136 @@
 		\item Research interests: compilers, algorithms, and infrastructure for fault-tolerant quantum computing (FTQC), quantum error correction, and quantum control, with a focus on the 3D SRF cavity bosonic mode qudit approach
 	\end{itemize}
 
+	%\smallskip
+
 	\entry{M.Sc. in Computer Science}{Northwestern University}{Evanston, IL, USA}{Sep. 2026 -- Present}
 
 	\entry{M.Sc. in Electronic Engineering}{University of Pisa}{Pisa, Italy}{Sep. 2023 -- Oct. 2025}
 	\begin{itemize}[noitemsep,leftmargin=10.0mm,rightmargin=0mm,topsep=6pt]
-		\item Specialization: Embedded Systems \& Mechatronics; degree grade: \textit{summa cum laude} (highest distinction)
-		\item Thesis: "\textit{Superconducting qubit readout and control system based on FPGA and development of a pulse sequencer}"
+		\item Specialization: Embedded Systems \& Mechatronics
+		\item Thesis title: "\textit{Superconducting qubit readout and control system based on FPGA and development of a pulse sequencer}"
+		\item Thesis advisors: Professor Massimo Macucci, Professor Stefano Di Pascoli, Dr. David Van Zanten
+		\item Degree grade: \textit{summa cum laude} (highest distinction)
 	\end{itemize}
+
+	%\smallskip
 
 	\entry{B.Sc. in Electronic Engineering}{University of Pisa}{Pisa, Italy}{Sep. 2020 -- Jul. 2023}
 	\begin{itemize}[noitemsep,leftmargin=10.0mm,rightmargin=0mm,topsep=6pt]
-		\item Thesis: "\textit{Dispersive readout of the Transmon qubit}" (advisor: Professor Massimo Macucci); degree grade: \textit{summa cum laude}
+		\item Thesis title: "\textit{Dispersive readout of the Transmon qubit}"
+		\item Thesis advisor: Professor Massimo Macucci
+		\item Degree grade: \textit{summa cum laude} (highest distinction)
 	\end{itemize}
 
 	\section{research experience}
 
 	\entry{Quantum Engineer}{SQMS, Fermilab}{Batavia, IL, USA}{Jan. 2026 -- Aug. 2026}
 	\begin{itemize}[noitemsep,leftmargin=10.0mm,rightmargin=0mm,topsep=6pt]
-		\item Calibrated SRF cavities using Quantum Machines control systems (\textit{OPX100} and \textit{OPX+} with \textit{Octave}).
+		\item Calibration of SRF cavities using Quantum Machines control systems (\textit{OPX100} and \textit{OPX+} with \textit{Octave}).
 		\item Developed automatic calibration routines using \textit{\href{https://qualibrate.qualang.io/}{Qualibrate}}.
-		\item Calibrated the \textit{\href{https://www.rigetti.com/novera}{Novera}} Rigetti QPU on the \textit{OPX1000} platform and built the infrastructure to auto-calibrate it and make it accessible to users on the cloud.
+		\item Calibrated the \textit{\href{https://www.rigetti.com/novera}{Novera}} Rigetti QPU using the \textit{OPX1000} platform.
+		\item Developed the infrastructure for auto-calibrating the Novera QPU and making it accessible on the cloud for users.
 	\end{itemize}
 
+	%\smallskip
+
 	\entry{Graduate Research Fellow in Quantum \& Electronic Engineering}{Department of Information Engineering, University of Pisa}{Pisa, Italy}{Sep. 2025 -- Jan. 2026}
+
+	\smallskip
+	Recipient of a research fellowship titled "\textit{Measurement of relaxation and decoherence times in superconducting qubits}".
 	\begin{itemize}[noitemsep,leftmargin=10.0mm,rightmargin=0mm,topsep=6pt]
-		\item Characterized multiple superconducting qubits using frequency multiplexing; performed the first qubit measurements ever conducted within the engineering department.
-		\item Developed FPGA-based qubit control and readout on the \textit{\href{https://github.com/openquantumhardware/qick}{QICK}} platform, achieving performance comparable to commercial controllers at a fraction of the hardware cost.
-		\item Engineered the microwave readout path (component selection, VNA and spectrum analyzer characterization), maximizing SNR without quantum-limited amplifiers.
-		\item Managed the laboratory's dilution refrigerator infrastructure and established remote access to qubit experiments (\textit{JupyterLab server}).
-		\item Trained and supervised master's students in qubit calibration procedures.
+		\item Characterization of multiple qubits using frequency multiplexing strategies. Performed the first qubit measurements ever conducted within the engineering department.
+		\item Management of the laboratory's dilution refrigerator infrastructure.
+		\item Microwave path engineering: component sizing and selection, and system characterization using RF instrumentation (VNA, spectrum analyzer). Maximizing the available SNR in the readout chain without relying on quantum-limited amplifiers.
+		\item Developed FPGA-based qubit control and readout using the \textit{\href{https://github.com/openquantumhardware/qick}{QICK}} platform, adapting it to our experimental setup. Achieved comparable performance to off-the-shelf commercial qubit controllers while significantly reducing hardware costs.
+		\item Established a remote-access infrastructure for qubit experiments (\textit{JupyterLab server}).
+		\item Trained and supervised master’s students in laboratory research, with a focus on qubit calibration procedures.
 	\end{itemize}
+
+	%\smallskip
 
 	\entry{Master Thesis Project}{SQMS, Fermilab}{Batavia, IL, USA}{May 2025 -- Jul. 2025}
 	\begin{itemize}[noitemsep,leftmargin=10.0mm,rightmargin=0mm,topsep=6pt]
-		\item Designed \textit{\href{https://github.com/leonardobove/qpcb}{QPCB}}, a custom pulse frequency conversion board, using microwave EM simulations (\textit{ADS Keysight}).
-		\item Engineered \textit{Qubase}, a Python pulse sequencer for the \textit{QICK} FPGA platform, using \textit{rustworkx} for sequence graph analysis.
-		\item Applied Qubase to 2D and 3D qubit characterization and automated high-throughput calibration workflows.
+		\item Designed and analyzed \textit{\href{https://github.com/leonardobove/qpcb}{QPCB}}, a custom pulse frequency conversion board, using microwave EM simulations (\textit{ADS Keysight}).
+		\item Engineered \textit{Qubase}, a high-level Python pulse sequencer for the \textit{\href{https://github.com/openquantumhardware/qick}{QICK}} FPGA platform, leveraging \textit{rustworkx} for sequence graph analysis.
+		\item Applied Qubase to characterize 2D and 3D superconducting qubits and support advanced quantum experiments (e.g. parallel fast-decay detection sequence).
+		\item Automated calibration workflows for high-throughput measurements.
 	\end{itemize}
 
-	\section{talks \& presentations}
+	\section{professional experience}
+
+	\entry{Chief Technology Officer}{E-Team Squadra Corse, FSAE team}{Pisa, Italy}{Sep. 2023 -- Sep. 2024}
+	\begin{itemize}[noitemsep,leftmargin=10.0mm,rightmargin=0mm,topsep=6pt]
+		\item Directed the development of the University of Pisa's first electric race car (\textit{Electronics \& Software Divisions}) for the 2023--2024 season, leading a team of $\sim$100 members.
+		\item Successfully completed the dynamic events at the Germany and Italy competitions with the team's first electric vehicle. At Formula Student Germany 2024, finished 11 positions higher in the overall ranking compared to the previous year, and ranked as the only Italian team to successfully complete the endurance event.
+		\item Approved and validated engineering projects.
+		\item Oversaw high-voltage battery systems.
+		\item Administered and maintained the team's GitLab server. Coordinated CI pipelines. Reviewed pull requests and issue workflows.
+		\item Fostered team cohesion through structured team-building initiatives.
+		\item Organized personnel logistics and supervised technical activities.
+	\end{itemize}
+
+	%\smallskip
+
+	\entry{Embedded Software Developer}{Sintonica s.r.l.}{Navacchio (PI), Italy}{May 2023 -- Sep. 2023}
+	\begin{itemize}[noitemsep,leftmargin=10.0mm,leftmargin=10.0mm,rightmargin=0mm,topsep=6pt]
+		\item Developed firmware drivers for TFT LCD displays on a custom embedded OS using Infineon PSoC ARM microcontrollers.
+		\item Contributed to the layout and enhancement of the company’s development kit PCB, integrating Cypress and nRF PSoC platforms.
+	\end{itemize}
+
+	%\smallskip
+
+	\entry{PCB Designer and Embedded System Developer}{E-Team Squadra Corse, FSAE team}{Pisa, Italy}{Sep. 2022 -- Sep. 2023}
+	\begin{itemize}[noitemsep,leftmargin=10.0mm,rightmargin=0mm,topsep=6pt]
+		\item Led development of embedded software for onboard PCB systems.
+		\item Implemented components of the Vehicle Control Unit using the FreeRTOS real-time OS.
+		\item Engineered a multi-architecture bootloader (ARM/AVR) with CAN bus support, enabling rapid firmware updates for inaccessible microcontrollers in time-critical scenarios.
+
+		\item Conducted unit and integration testing of firmware modules. Co-developed a virtualization framework enabling \textit{Model-in-the-loop} and \textit{Software-in-the-loop} testing of firmware prior to deployment on physical hardware.
+	\end{itemize}
+
+	\section{skills}
+	\begin{minipage}[t]{0.48\textwidth}
+		\textbf{Software Development Tools \& OS} \\
+		Git, Linux
+		\\[4pt]
+		\textbf{Programming Languages} \\
+		C/C++, Python, Verilog, VHDL, MATLAB, Bash, Assembly \\[4pt]
+		\textbf{Quantum Computing} \\
+		Superconducting qubit \& bosonic cavity mode qudit characterization, Quantum Machines (OPX, OPX+, OPX1000, Octave), Qualibrate, Qiskit, QuTiP \\[4pt]
+		\textbf{FPGA Design} \\
+		Vivado, Quartus, ModelSim
+		\\[4pt]
+		\textbf{Embedded Systems} \\
+		STM32CubeIDE, PSoC Creator, Simulink Model-Based Design
+	\end{minipage}
+	\hfill
+	\begin{minipage}[t]{0.48\textwidth}
+		\textbf{Analog Design} \\
+		SPICE, ADS
+		\\[4pt]
+		\textbf{MEMS Design \& Simulation} \\
+		COMSOL Multiphysics \\[4pt]
+		\textbf{Microcontroller Architectures} \\
+		AVR, ARM
+		\\[4pt]
+		\textbf{PCB Design} \\
+		KiCad, Altium
+		\\[4pt]
+		\textbf{Lab \& Fabrication} \\
+		VNA, soldering, prototyping, Autodesk Fusion 360, 3D printing
+	\end{minipage}
+
+	\section{languages}
+	\begin{tabular}{l l}
+		\textbf{Italian} & Native speaker \\
+		\textbf{English} & C2 level (Cambridge \textit{Certificate in Advanced English}, 2020) \\
+		\textbf{German} & B2 level (Linguistic Center \textit{CLI} University of Pisa, 2022) \\
+		\textbf{Spanish} & B1 level \\
+		\textbf{French} & A2 level
+	\end{tabular}
+
+	\section{invited talks \& presentations}
 	\entry{Invited Talk}{Quantum Device Lab, Department of Physics, ETH Zürich}{Zürich, Switzerland}{Jul. 2025} \\
 	"\textit{Superconducting qubit readout and control system based on FPGA and development of a pulse sequencer}"
 
@@ -99,31 +190,75 @@
 	\entry{Poster}{Adaptive Quantum Circuits Conference (AQC26)}{Chicago, IL, USA}{Oct. 2026} \\
 	"\textit{Teaching an LLM Agent to Calibrate a Superconducting Cavity}"
 
-	\section{professional experience}
+	\section{selected projects}
 
-	\entry{Chief Technology Officer}{E-Team Squadra Corse, FSAE team}{Pisa, Italy}{Sep. 2023 -- Sep. 2024}
+	%\smallskip
+
+	\entry{\href{https://github.com/leonardobove/handwritten_digit_recognition}{Handwritten Digit Recognition}}{University of Pisa, \textit{Digital System Design}, Professor Roberto Saletti}{Pisa, Italy}{Jan. 2025 -- Feb. 2025}
 	\begin{itemize}[noitemsep,leftmargin=10.0mm,rightmargin=0mm,topsep=6pt]
-		\item Led the Electronics and Software divisions of a $\sim$100-member team building the University of Pisa's first electric race car for the 2023--2024 season.
-		\item Completed the dynamic events at the Germany and Italy competitions with the team's first electric vehicle; at Formula Student Germany 2024, improved the overall ranking by 11 positions and was the only Italian team to complete the endurance event.
-		\item Oversaw high-voltage battery systems, approved engineering projects, and administered the team's GitLab server and CI pipelines.
+		\item Engineered a neural-network–based handwritten digit recognizer on the Altera DE10-Lite (MAX10 FPGA).
+		\item Built a Python digital twin for training and quantization.
+		\item Implemented custom Verilog drivers for touchscreen control and LT24 visualization.
 	\end{itemize}
 
-	\entry{Embedded Software Developer}{Sintonica s.r.l.}{Navacchio (PI), Italy}{May 2023 -- Sep. 2023}
+	%\smallskip
+	\entry{\href{https://github.com/leonardobove/dual_axis_accelerometer}{Dual Axis Accelerometer}}{University of Pisa, \textit{Sensor and Microsystem Design}, Professor Massimo Piotto}{Pisa, Italy}{Dec. 2024 -- Jan. 2025}
 	\begin{itemize}[noitemsep,leftmargin=10.0mm,rightmargin=0mm,topsep=6pt]
-		\item Developed TFT LCD display firmware drivers on a custom embedded OS (Infineon PSoC ARM).
+		\item Simulated a dual-axis MEMS accelerometer with T-shaped beams using COMSOL.
+		\item Analyzed device performance and application range, benchmarking against lumped-element models.
 	\end{itemize}
 
-	\entry{PCB Designer and Embedded System Developer}{E-Team Squadra Corse, FSAE team}{Pisa, Italy}{Sep. 2022 -- Sep. 2023}
+	%\smallskip
+
+	\entry{\href{https://github.com/leonardobove/rubiks_cube_automatic_solver/tree/main}{Rubik's Cube Automatic Solver}}{University of Pisa, \textit{Mechatronic Systems Design}, Professor Roberto Di Rienzo}{Pisa, Italy}{Nov. 2024 -- Dec. 2024}
 	\begin{itemize}[noitemsep,leftmargin=10.0mm,rightmargin=0mm,topsep=6pt]
-		\item Led embedded software for onboard PCB systems, including Vehicle Control Unit components on FreeRTOS, and a multi-architecture (ARM/AVR) CAN bootloader.
-		\item Co-developed a \textit{Model-in-the-loop} and \textit{Software-in-the-loop} virtualization framework for firmware testing before deployment on hardware.
+		\item Designed a servo-actuated Rubik's Cube solver robot controlled by an S32K144EVB.
+		\item Developed the system using Simulink Model-Based Design.
+		\item Built a digital twin of the complete robotic system.
 	\end{itemize}
 
-	\section{skills \& languages}
-	\textbf{Programming \& tools:} Python, C/C++, Verilog, VHDL, MATLAB, Bash, Assembly, Git, GitLab CI, Linux \\
-	\textbf{Quantum computing:} superconducting qubit \& bosonic cavity qudit characterization, Quantum Machines (OPX, OPX+, OPX1000, Octave), Qualibrate, QICK, Qiskit, QuTiP \\
-	\textbf{FPGA \& embedded:} Vivado, Quartus, ModelSim, FreeRTOS, ARM, AVR, STM32CubeIDE, PSoC Creator, Simulink \\
-	\textbf{Hardware \& design:} KiCad, Altium, SPICE, ADS, COMSOL Multiphysics, Autodesk Fusion 360 \\
-	\textbf{Languages:} Italian (native), English (C2), German (B2), Spanish (B1), French (A2)
+	%\smallskip
+
+	\entry{\href{https://github.com/leonardobove/spacefibre_pll}{SpaceFibre PLL}}{University of Pisa, \textit{Wireless Integrated Circuits}, Professor Daniele Rossi}{Pisa, Italy}{Sep. 2022 -- Sep. 2023}
+	\begin{itemize}[noitemsep,leftmargin=10.0mm,rightmargin=0mm,topsep=6pt]
+		\item Modeled and simulated a SpaceFibre-compatible 6.25GHz PLL, using the SG25H4 0.25 \(\mu\)m SiGe BiCMOS technology.
+		\item Evaluated system stability and performance metrics.
+	\end{itemize}
+
+
+	\section{honors \& awards}
+
+	\entry{\textit{Summa cum laude} (110/110), M.Sc. in Electronic Engineering}{University of Pisa}{Pisa, Italy}{2025}
+
+	\smallskip
+	\entry{\textit{Summa cum laude} (110/110), B.Sc. in Electronic Engineering}{University of Pisa}{Pisa, Italy}{2023}
+
+	\smallskip
+	\entry{Industry 5.0 Excellence Learning Path}{FoReLab project, University of Pisa}{Pisa, Italy}{2025}
+
+	\smallskip
+	{\leftskip0pt\rightskip0pt plus 1fil\parfillskip0pt plus 1fil\noindent
+	Specialized training program designed to develop advanced skills in next-generation industrial technologies by integrating research, innovation, and hands-on projects aligned with the principles of Industry 5.0.\par}
+
+	\smallskip
+	\entry{Industry 4.0 Learning Path}{University of Pisa}{Pisa, Italy}{2025}
+
+	\smallskip
+	{\leftskip0pt\rightskip0pt plus 1fil\parfillskip0pt plus 1fil\noindent
+	Training program that provides practical and theoretical skills in digital manufacturing, smart automation, and modern industrial technologies aligned with the principles of Industry 4.0.\par}
+
+	\section{extracurricular activities}
+	\entry{Private Tutoring}{High school students}{Pisa, Italy}{2023 -- 2025}
+	\begin{itemize}[noitemsep,leftmargin=10.0mm,rightmargin=0mm,topsep=6pt]
+		\item Weekly one-to-one tutoring for 5+ students in Computer Science, Electronics, Physics, and Mathematics, achieving an average 30\% improvement in grades.
+	\end{itemize}
+
+	\smallskip
+
+	\entry{Violin}{"Hans Werner Henze" Institute of Music}{Montepulciano, Italy}{2009 -- 2025}
+	\begin{itemize}[noitemsep,leftmargin=10.0mm,rightmargin=0mm,topsep=6pt]
+		\item Individual lessons and orchestral performances with the \textit{Poliziana Orchestra} at the annual \textit{Cantiere Internazionale d'Arte di Montepulciano}, plus periodic symphonic concerts.
+		\item Awarded 3 merit-based scholarships (incl. the \textit{Guido Masneri} and \textit{Orchestra Poliziana} prizes) by the \textit{Cantiere Internazionale d'Arte di Montepulciano} foundation.
+	\end{itemize}
 
 \end{document}
