@@ -13,7 +13,7 @@
 \hypersetup{colorlinks, urlcolor=black, linkcolor=black}
 
 % Geometry
-\geometry{hmargin=1.9cm, vmargin=1.40cm}
+\geometry{hmargin=1.9cm, vmargin=1.30cm}
 \setlength\parindent{0pt}
 \setlength{\smallskipamount}{6pt plus 2pt minus 2pt}
 \setlength{\medskipamount}{12pt plus 4pt minus 4pt}
@@ -24,15 +24,16 @@
 \titleformat{\section}{\scshape\LARGE\raggedright}{}{0em}{}[\titlerule]
 \titlespacing{\section}{0pt}{\medskipamount}{\smallskipamount}
 %\newcommand{\heading}[2]{\centering{\sffamily\Huge #1}\\\smallskip{\large{#2}}}
-\newcommand{\heading}[2]{\centering{\Huge #1}\\\smallskip{\large{#2}}}
+\newcommand{\heading}[2]{\centering{\huge #1}\\\smallskip{\large{#2}}}
 \newcommand{\entry}[4]{{{\textbf{#1}}} \hfill #3 \\ #2 \hfill #4}
 \newcommand{\noboldentry}[4]{{{#1}} \hfill #3 \\ #2 \hfill #4}
 \newcommand{\tableentry}[3]{\textsc{#1} & #2\expandafter\ifstrequal\expandafter{#3}{}{\\}{\\[6pt]}}
 
 \begin{document}
+\raggedright
 
 	% Name & headline
-	\heading{Leonardo Bove}{Ph.D. Student in Computer Science, Northwestern University\\Quantum Engineering Research with SQMS, Fermilab}
+	\heading{Leonardo Bove}{Ph.D. Student in Computer Science, Northwestern University}
 
 	% Contact line
 	\begin{center}
@@ -48,7 +49,8 @@
 
 	\entry{Ph.D. in Computer Science}{Northwestern University}{Evanston, IL, USA}{Sep. 2026 -- Present}
 	\begin{itemize}[noitemsep,leftmargin=10.0mm,rightmargin=0mm,topsep=6pt]
-		\item Focus: compilers, algorithms, and infrastructure for fault-tolerant quantum computing, quantum error correction, and quantum control
+		\item Focus: quantum computer architecture for bosonic qudit systems based on SRF cavities, across the hardware--software interface (compilers, quantum error correction, and control)
+		\item Ongoing research collaboration with the SQMS Center at Fermilab
 	\end{itemize}
 
 	\entry{M.Sc. in Computer Science}{Northwestern University}{Evanston, IL, USA}{Sep. 2026 -- Present}
@@ -125,7 +127,7 @@
 	\end{itemize}
 
 	\section{skills}
-	\begin{minipage}[t]{0.48\textwidth}
+	\begin{minipage}[t]{0.48\textwidth}\raggedright
 		\textbf{Programming Languages} \\
 		Python, C/C++, Verilog, VHDL, MATLAB, Bash, Assembly \\[4pt]
 		\textbf{Quantum Computing} \\
@@ -134,7 +136,7 @@
 		Git, GitLab CI, Linux, JupyterLab
 	\end{minipage}
 	\hfill
-	\begin{minipage}[t]{0.48\textwidth}
+	\begin{minipage}[t]{0.48\textwidth}\raggedright
 		\textbf{FPGA \& Embedded Systems} \\
 		Vivado, Quartus, ModelSim, FreeRTOS, ARM, AVR, STM32CubeIDE, PSoC Creator, Simulink Model-Based Design \\[4pt]
 		\textbf{Hardware \& Design} \\
