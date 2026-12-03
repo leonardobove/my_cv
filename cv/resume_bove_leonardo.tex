@@ -24,7 +24,7 @@
 \titleformat{\section}{\scshape\LARGE\raggedright}{}{0em}{}[\titlerule]
 \titlespacing{\section}{0pt}{\medskipamount}{\smallskipamount}
 %\newcommand{\heading}[2]{\centering{\sffamily\Huge #1}\\\smallskip{\large{#2}}}
-\newcommand{\heading}[2]{\centering{\huge #1}\\\smallskip{\large{#2}}}
+\newcommand{\heading}[2]{\centering{\LARGE #1}\\\smallskip{\large{#2}}}
 \newcommand{\entry}[4]{{{\textbf{#1}}} \hfill #3 \\ #2 \hfill #4}
 \newcommand{\noboldentry}[4]{{{#1}} \hfill #3 \\ #2 \hfill #4}
 \newcommand{\tableentry}[3]{\textsc{#1} & #2\expandafter\ifstrequal\expandafter{#3}{}{\\}{\\[6pt]}}
@@ -37,7 +37,7 @@
 
 	% Contact line
 	\begin{center}
-		\footnotesize
+		\normalsize
 		Chicago, IL \quad\textbar\quad
 		(708) 979-4242 \quad\textbar\quad
 		\href{mailto:leonardobove2031@u.northwestern.edu}{leonardobove2031@u.northwestern.edu} \\
@@ -67,9 +67,9 @@
 
 	\entry{Quantum Engineer}{SQMS, Fermilab}{Batavia, IL, USA}{Jan. 2026 -- Aug. 2026}
 	\begin{itemize}[noitemsep,leftmargin=10.0mm,rightmargin=0mm,topsep=6pt]
-		\item Calibrated SRF cavities using Quantum Machines control systems (\textit{OPX1000} and \textit{OPX+} with \textit{Octave}).
-		\item Developed automatic calibration routines using \textit{\href{https://qualibrate.qualang.io/}{Qualibrate}}.
-		\item Calibrated the \textit{\href{https://www.rigetti.com/novera}{Novera}} Rigetti QPU on the \textit{OPX1000} platform and built the infrastructure to auto-calibrate it and make it accessible to users on the cloud.
+		\item Calibrated SRF cavities using Quantum Machines control systems (\textit{OPX1000} and \textit{OPX+} with \textit{Octave})
+		\item Developed automatic calibration routines using \textit{\href{https://qualibrate.qualang.io/}{Qualibrate}}
+		\item Calibrated the \textit{\href{https://www.rigetti.com/novera}{Novera}} Rigetti QPU on the \textit{OPX1000} platform and built the infrastructure to auto-calibrate it and make it accessible to users on the cloud
 	\end{itemize}
 
 	\smallskip
@@ -77,37 +77,37 @@
 	\needspace{4\baselineskip}
 	\entry{Graduate Research Fellow in Quantum \& Electronic Engineering}{Department of Information Engineering, University of Pisa}{Pisa, Italy}{Sep. 2025 -- Jan. 2026}
 	\begin{itemize}[noitemsep,leftmargin=10.0mm,rightmargin=0mm,topsep=6pt]
-		\item Characterized multiple superconducting qubits using frequency multiplexing; performed the first qubit measurements ever conducted within the engineering department.
-		\item Developed FPGA-based qubit control and readout on the \textit{\href{https://github.com/openquantumhardware/qick}{QICK}} platform, achieving performance comparable to commercial controllers at a fraction of the hardware cost.
-		\item Engineered the microwave readout path (component selection, VNA and spectrum analyzer characterization), maximizing SNR without quantum-limited amplifiers.
-		\item Managed the laboratory's dilution refrigerator infrastructure and established remote access to qubit experiments (\textit{JupyterLab server}).
-		\item Trained and supervised master's students in qubit calibration procedures.
+		\item Characterized multiple superconducting qubits using frequency multiplexing; performed the first qubit measurements ever conducted within the engineering department
+		\item Developed FPGA-based qubit control and readout on the \textit{\href{https://github.com/openquantumhardware/qick}{QICK}} platform, achieving performance comparable to commercial controllers at a fraction of the hardware cost
+		\item Engineered the microwave readout path (component selection, VNA and spectrum analyzer characterization), maximizing SNR without quantum-limited amplifiers
+		\item Managed the laboratory's dilution refrigerator infrastructure and established remote access to qubit experiments (\textit{JupyterLab server})
+		\item Trained and supervised master's students in qubit calibration procedures
 	\end{itemize}
 
 	\smallskip
 
 	\entry{Master Thesis Researcher}{SQMS, Fermilab}{Batavia, IL, USA}{May 2025 -- Jul. 2025}
 	\begin{itemize}[noitemsep,leftmargin=10.0mm,rightmargin=0mm,topsep=6pt]
-		\item Designed \textit{\href{https://github.com/leonardobove/qpcb}{QPCB}}, a custom pulse frequency conversion board, using microwave EM simulations (\textit{ADS Keysight}).
-		\item Engineered \textit{Qubase}, a Python pulse sequencer for the \textit{QICK} FPGA platform, using \textit{rustworkx} for sequence graph analysis.
-		\item Applied Qubase to 2D and 3D qubit characterization and automated high-throughput calibration workflows.
+		\item Designed \textit{\href{https://github.com/leonardobove/qpcb}{QPCB}}, a custom pulse frequency conversion board, using microwave EM simulations (\textit{ADS Keysight})
+		\item Engineered \textit{Qubase}, a Python pulse sequencer for the \textit{QICK} FPGA platform, using \textit{rustworkx} for sequence graph analysis
+		\item Applied Qubase to 2D and 3D qubit characterization and automated high-throughput calibration workflows
 	\end{itemize}
 
 	\smallskip
 
 	\entry{Embedded Software Developer}{Sintonica s.r.l.}{Navacchio (PI), Italy}{May 2023 -- Sep. 2023}
 	\begin{itemize}[noitemsep,leftmargin=10.0mm,rightmargin=0mm,topsep=6pt]
-		\item Developed TFT LCD display firmware drivers on a custom embedded OS (Infineon PSoC ARM).
-		\item Contributed to the layout of the company's development kit PCB (Cypress and nRF PSoC platforms).
+		\item Developed TFT LCD display firmware drivers on a custom embedded OS (Infineon PSoC ARM)
+		\item Contributed to the layout of the company's development kit PCB (Cypress and nRF PSoC platforms)
 	\end{itemize}
 
 	\smallskip
 
 	\entry{PCB Designer and Embedded System Developer}{E-Team Squadra Corse, FSAE team}{Pisa, Italy}{Sep. 2022 -- Sep. 2023}
 	\begin{itemize}[noitemsep,leftmargin=10.0mm,rightmargin=0mm,topsep=6pt]
-		\item Led development of embedded software for onboard PCB systems, including Vehicle Control Unit components on FreeRTOS.
-		\item Engineered a multi-architecture (ARM/AVR) CAN bootloader enabling rapid firmware updates for inaccessible microcontrollers.
-		\item Co-developed a virtualization framework for \textit{Model-in-the-loop} and \textit{Software-in-the-loop} testing of firmware before deployment on hardware; conducted unit and integration testing.
+		\item Led development of embedded software for onboard PCB systems, including Vehicle Control Unit components on FreeRTOS
+		\item Engineered a multi-architecture (ARM/AVR) CAN bootloader enabling rapid firmware updates for inaccessible microcontrollers
+		\item Co-developed a virtualization framework for \textit{Model-in-the-loop} and \textit{Software-in-the-loop} testing of firmware before deployment on hardware; conducted unit and integration testing
 	\end{itemize}
 
 	\section{presentations}
@@ -120,10 +120,10 @@
 
 	\entry{Chief Technology Officer}{E-Team Squadra Corse, FSAE team}{Pisa, Italy}{Sep. 2023 -- Sep. 2024}
 	\begin{itemize}[noitemsep,leftmargin=10.0mm,rightmargin=0mm,topsep=6pt]
-		\item Led the Electronics and Software divisions of a $\sim$100-member team building the University of Pisa's first electric race car for the 2023--2024 season.
-		\item Completed the dynamic events at the Germany and Italy competitions with the team's first electric vehicle; at Formula Student Germany 2024, improved the overall ranking by 11 positions and was the only Italian team to complete the endurance event.
-		\item Oversaw high-voltage battery systems and approved and validated engineering projects.
-		\item Administered the team's GitLab server, coordinated CI pipelines, and reviewed pull requests.
+		\item Led the Electronics and Software divisions of a $\sim$100-member team building the University of Pisa's first electric race car for the 2023--2024 season
+		\item Completed the dynamic events at the Germany and Italy competitions with the team's first electric vehicle; at Formula Student Germany 2024, improved the overall ranking by 11 positions and was the only Italian team to complete the endurance event
+		\item Oversaw high-voltage battery systems and approved and validated engineering projects
+		\item Administered the team's GitLab server, coordinated CI pipelines, and reviewed pull requests
 	\end{itemize}
 
 	\section{skills}
